@@ -1,0 +1,1 @@
+MapReduce processes big data using mapper, combiner, shuffle and reducer stages. Hadoop MapReduce partitions intermediate keys across reducers. Distributed indexing builds posting lists in parallel.

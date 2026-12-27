@@ -1,0 +1,1 @@
+Hadoop supports distributed storage and parallel data processing. HDFS stores data across machines. MapReduce uses mapper and reducer tasks. YARN manages cluster resources.

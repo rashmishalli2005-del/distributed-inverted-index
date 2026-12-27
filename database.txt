@@ -1,0 +1,1 @@
+Database systems store and retrieve information. A search engine uses an inverted index to find documents efficiently. An inverted index maps a term to its documents.

@@ -1,0 +1,1 @@
+Computer networks connect devices. Distributed systems coordinate workers using network protocols. Distributed computing divides tasks among machines.

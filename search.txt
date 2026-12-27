@@ -1,0 +1,1 @@
+Search engines use tokenization, inverted indexing and relevance ranking. A search engine finds documents by retrieving posting lists. TF IDF scores rank search results.
